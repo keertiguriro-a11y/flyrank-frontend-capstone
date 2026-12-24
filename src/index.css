@@ -1,0 +1,24 @@
+*,
+*::before,
+*::after {
+  box-sizing: border-box;
+}
+
+body {
+  margin: 0;
+  min-height: 100vh;
+  background: #f4f1ec;
+  color: #1c1917;
+  font-family: "Segoe UI", system-ui, sans-serif;
+}
+
+.page {
+  min-height: 100vh;
+  padding: 1.25rem 1rem 2.5rem;
+}
+
+@media (min-width: 768px) {
+  .page {
+    padding: 3rem 1.5rem;
+  }
+}
