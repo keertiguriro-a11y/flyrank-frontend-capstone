@@ -3,3 +3,10 @@ Use HTML, CSS, JAVASCRIPT, React
 make sure website look good both on mobile phone and laptop
 Website should look clean and modern
 Explain your code in simple words so i can learn 
+
+- every form input must include a visible '<label>' tag and 
+an explicit 'autoComplete' attribute (such as 'autoComplete="name"' or 'autoComplete="email"').
+- Form validation must block submission and display inline error messages for
+empty required fields, invalid emails without '@', and phone numbers under 10 digits.
+- Automated tests must only use packages already installed in 'package.json'
+(never assume external Python or Playwright dependencies are installed).
